@@ -5,7 +5,7 @@
         {
             "name": "青岛电视",
             "type": 0,
-            "url": "https://gitee.com/x21y/yx/raw/main/qdyd.nzk",
+            "url": "https://gitee.com/x21y/duo/raw/master/qdyd.nzk",
             "playerType": 2,
             "ua": "okhttp/3",
             "epg": "https://mytvsuperepg.860775.xyz/epg.xml",
