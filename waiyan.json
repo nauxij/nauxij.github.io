@@ -9,7 +9,7 @@
             "playerType": 2,
             "ua": "okhttp/3",
             "epg": "https://epg.wwwsta.com/download/e.xml",
-            "logo": "https://gitee.com/x21y/yx/raw/master/{name}.png"
+            "logo": "https://gitee.com/x21y/yx/raw/main/{name}.png"
         }
     ],
     "sites": [
